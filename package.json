@@ -1,0 +1,21 @@
+{
+  "name": "vikram",
+  "version": "1.0.0",
+  "description": "hello guys",
+  "main": "file.js",
+  "scripts": {
+    "test": "index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "yes"
+  },
+  "keywords": [
+    "yes"
+  ],
+  "author": "aman",
+  "license": "ISC"
+  
+  
+}
